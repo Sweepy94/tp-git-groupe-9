@@ -1,6 +1,8 @@
 # Projet TP Git
 
-**Nom du projet : Projet Git – Groupe 9**s
+**Nom du projet : Projet Git – Groupe 9**
+
+**Nom du projet : TP Git - Groupe 9**
 
 Bienvenue dans ce petit TP Git.
 
